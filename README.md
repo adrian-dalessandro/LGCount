@@ -1,5 +1,5 @@
 > [!NOTE]
-> The results from the paper are simply what I could achieve while working on the project and with the given dataset constraints. I strongly believe there is a much higher bound on the performance of the model given more data and better loss functions. You could try bringing in 3D rendered synthetic counting datasets (like MixCount), crowd counting datasets (SHA, SHB, JHU, etc.), or anything else to further expand the model performance, and I strongly encourage people to explore extensions to this work 🙂 
+> The results from the paper are simply what I could achieve given the project timeline and dataset constraints. I think the model has a much higher performance bound with more data and better loss functions. Bringing in 3D rendered datasets (i.e. MixCount) or crowd counting datasets could improve this further, and I strongly encourage people to explore extensions to this work 🙂 
 
 ![banner](./banner.jpeg)
 
