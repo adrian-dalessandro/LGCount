@@ -210,6 +210,54 @@ python demo.py --image 13.jpg --context contexts.pt --key 13__Gala_Apple ...
 A key is the layout's filename without `.json`, so `13__Gala_Apple.json` becomes `--key 13__Gala_Apple`. One file holds as many as you like, and
 since a context is per-layout rather than per-image, the same entry serves every image you pair that layout with.
 
+## Reference: every argument
+
+Three entry points. Anything not listed is not a flag.
+
+### `demo.py` — count one image
+
+| | | |
+|---|---|---|
+| `--image` | the photograph | |
+| `--base_model` | FLUX.3 Image Klein checkpoint directory | [install](#1-the-backbone) |
+| `--lora` | the adapter `.safetensors` | [install](#2-the-adapter) |
+| `--layout` | a layout JSON | [layouts](#layout-construction-specifying-what-to-count) |
+| `--category` | class name only; builds a full-frame layout | [layouts](#layout-construction-specifying-what-to-count) |
+| `--tile` | the deployed tiled recipe | [tiling](#tiling) |
+| `--upsampler_count` | median member **and** grid gate; `--tile` is weaker without it | [tiling](#tiling) |
+| `--upscale_dir` | pre-computed super-resolved crops | [super-resolution](#super-resolving-the-crops) |
+| `--low_memory` | never hold both models at once | [memory](#memory) |
+| `--context` | pre-encoded contexts `.pt`; the text encoder never loads | [memory](#memory) |
+| `--key` | which context inside that file | [memory](#memory) |
+| `--save_density` | write the density map as `.npy` | |
+| `--device` | default `cuda` | |
+
+### `demo_lookalikes.py` — the 10 bundled examples
+
+`--base_model`, `--lora`, `--low_memory`, `--context`, `--device` as above, plus:
+
+| | |
+|---|---|
+| `--only` | run one photograph, by filename |
+| `--save_maps` | directory to write the density maps into |
+
+### `python -m lgcount.upsample` — Stage 1, layout JSON out
+
+| | | |
+|---|---|---|
+| `image` `category` | positional: the photograph, and what to count | [upsampler](#3-the-upsampler) |
+| `-o` | write to a file instead of stdout | |
+| `--backend` | `local` (default) or `router` | [upsampler](#3-the-upsampler) |
+| `--vlm` | directory of downloaded Qwen3.8-27B weights | [upsampler](#3-the-upsampler) |
+| `--allow_download` | let `--vlm` be a hub id and fetch ~52 GB | |
+| `--dtype` | `bfloat16` by default | |
+| `--sample` | sample instead of greedy; the paper's harvest sampled | |
+| `--hf_token` | `--backend router` only; prefer `$HF_TOKEN` | [upsampler](#3-the-upsampler) |
+| `--broad` | superordinate used only in the negatives clause | |
+| `--family` | `fullcount` (layout + count) or `full` | |
+| `--raw` | also write the model's unparsed reply | |
+| `--show_prompt` | print the request and exit, calling nothing | |
+
 ## Licence
 
 The **code** is Apache-2.0 (`LICENSE`).
