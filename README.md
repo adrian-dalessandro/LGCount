@@ -1,4 +1,3 @@
-
 ![banner](./banner.jpeg)
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.33344-b31b1b.svg)](https://arxiv.org/abs/2611.33344) &nbsp;
@@ -11,7 +10,7 @@
 
 # LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting
 
-This project uses a vision-language model, known as the the prompt upsampler, to write a structured layout for a specific image specifying what to count, where, and what to ignore. It then uses this layout as conditioning for a diffusion model adapted into a single-step counter, which turns that layout into a density map (i.e. it integrates to the count). This repository currently only provides the inference path, but we will add more infrastructure over time. 
+This project uses a vision-language model, known as the prompt upsampler, to write a structured layout for a specific image specifying what to count, where, and what to ignore. It then uses this layout as conditioning for a diffusion model adapted into a single-step counter, which turns that layout into a density map (i.e. it integrates to the count). This repository currently only provides the inference path, but we will add more infrastructure over time. 
 
 ```python
 from lgcount import LGCounter, upsample
@@ -27,19 +26,16 @@ layout, vlm_count, _ = upsample.upsample(imgf, target_name,
                                          vlm="qwen3.8-27b")
 
 # STAGE 2 -- the counter turns that layout into a density map.
-counter = LGCounter(base_model="path/to/flux-3-image-klein", lora=lora_weight)
+counter = LGCounter(base_model="path/to/flux-3-image-klein", lora_path=lora_weight)
 pred = counter.count(imgf, layout, upsampler_count=vlm_count)
 print(pred.count)          # 63.9
 pred.density.sum()         # the same number; the map IS the prediction
 ```
-To get the full effecti, Stage 1 needs the Qwen3.8-27B weights (~52 GB) and a GPU to put them on; a hosted backend exists for when you have neither. The two stages are separate
-models joined by text, so you can supply the layout from anywhere — a
-harvested JSON, your own detector, another VLM. The weakest layout the
-counter accepts is a bare class name over the whole frame:
+To get the full effect, Stage 1 needs the Qwen3.8-27B weights (~52 GB) and a GPU to put them on; a hosted backend exists for when you have neither. The two stages are separate models joined by text, so you can supply the layout from anywhere — a harvested JSON, your own detector, another VLM.
 
 
 ## Upsampler-Free Demo Code
-Don't want to download an upsampler (like QWEN3.8) to test out LGCount? Don't worry! We have provided a demo script for counter-only inference for 10 example images, each holding two or more visually similar categories, and we supply multiple layout for each image to show how the counting model modifies the density map based on the layout. This script provides the simplest inference process from the paper, excluding more computationally expensive inference techniques like tiling.
+Don't want to download an upsampler (like QWEN3.8) to test out LGCount? Don't worry! We have provided a demo script for counter-only inference for 10 example images, each holding two or more visually similar categories, and we supply multiple layouts for each image to show how the counting model modifies the density map based on the layout. This script provides the simplest inference process from the paper, excluding more computationally expensive inference techniques like tiling.
 ```bash
 python demo_lookalikes.py --base_model /path/to/flux-3-image-klein \
     --lora weights/lgcount_e5c.safetensors
@@ -71,7 +67,7 @@ This is about 20 GB. You should end up with `vae/`, `transformer/` and `text_enc
 
 ### 2. The adapter
 
-The following weights, `lgcount_e5c.safetensors` and `lgcount.json`, may be download from the following release link:
+The following weights, `lgcount_e5c.safetensors` and `lgcount.json`, may be downloaded from the following release link:
 
 &nbsp;&nbsp;[![Weights](https://img.shields.io/badge/download-weights-brightgreen?style=for-the-badge&logo=googledrive)](https://drive.google.com/drive/folders/1Yg328F3AFhar0_D9jE7coXFWfGqswWx2?usp=drive_link)
 
@@ -91,12 +87,12 @@ If you don't want to download Qwen3.8-27B, you can also use a hosted paid API pr
 
 **Get a token.** At <https://huggingface.co/settings/tokens>, create one with permission to call Inference Providers.
 
-**Give it to the tool.** Login to the huggingface cli using the following script
+**Give it to the tool.** Log in to the Hugging Face CLI:
 ```bash
 huggingface-cli login # prompts, stores in ~/.cache/huggingface/token
 ```
 
-**Run it.** as follows:
+**Run it.**
 ```bash
 # just the layout, as JSON on stdout
 python -m lgcount.upsample bowl.jpg "Jalapeno Pepper" --backend router
@@ -153,15 +149,13 @@ A forward pass sees a fixed number of tokens whatever the image, so the binding 
 python demo.py --image shelf.jpg --category markers --tile \
     --upsampler_count 480 --base_model ... --lora ...
 ```
+`--upsampler_count` does two jobs: it is the third member of the median, and it is the signal that selects the grid. Without it there is no gate and the median reduces to the single pass.
 
 `--tile` turns it on; the thresholds are not command-line arguments. The grid, the overlap, the two gates and the clamp are fitted constants that live in the checkpoint's recipe, because choosing your own silently changes the method. Override them explicitly if you are experimenting:
 
 ```python
 LGCounter(base, adapter, tile_gate_5=250.0)
 ```
-
-`--upsampler_count` does two jobs: it is the third member of the median, and it is the signal that selects the grid. Without it there is no gate and the median reduces to the single pass.
-
 
 ### Super-resolving the crops
 
