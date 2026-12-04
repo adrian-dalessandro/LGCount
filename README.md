@@ -17,7 +17,7 @@ from lgcount import LGCounter, upsample
 
 imgf = "basket.jpg"
 target_name = "strawberries"
-lora_weight = "lgcount.safetensors"
+lora_weight = "lgcount_e5c.safetensors"
 
 # STAGE 1 -- a VLM looks at the photograph and writes the layout.
 # It runs on YOUR machine from downloaded weights, but requires that you download QWEN3.8.
