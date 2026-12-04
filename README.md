@@ -38,9 +38,8 @@ harvested JSON, your own detector, another VLM. The weakest layout the
 counter accepts is a bare class name over the whole frame:
 
 
-## Demo Code
-Running the code below demonstrates a counter-only inference step for 10 provided example images, each holding two or more visually similar
-categories. Rather than requiring you to download an upsampler (like QWEN3.8), we supply more than one layout for each image to show how the counting model modifies the density map based on the layout. This script provides the simplest inference process from the paper, excluding more computationally expensive inference techniques like tiling.
+## Upsampler-Free Demo Code
+Don't want to download an upsampler (like QWEN3.8) to test out LGCount? Don't worry! We have provided a demo script for counter-only inference for 10 example images, each holding two or more visually similar categories, and we supply multiple layout for each image to show how the counting model modifies the density map based on the layout. This script provides the simplest inference process from the paper, excluding more computationally expensive inference techniques like tiling.
 ```bash
 python demo_lookalikes.py --base_model /path/to/flux-3-image-klein \
     --lora weights/lgcount_e5c.safetensors
@@ -79,50 +78,41 @@ The following weights, `lgcount_e5c.safetensors` and `lgcount.json`, may be down
 Put both in `weights/`, or anywhere, so long as they stay **beside each other**. `weights/README.md` has the
 checksum.
 
-### Then
+### 3. The Upsampler
+
+We recommend downloading `Qwen3.8-27B`, which our paper found provided the best results across the tested datasets. You can download the weights with the huggingface-cli as follows:
 
 ```bash
-python demo.py --image basket.jpg --category strawberries \
-    --base_model checkpoints/flux-3-image-klein \
-    --lora weights/lgcount_e5c.safetensors
+# once, about 52 GB
+huggingface-cli download Qwen/Qwen3.8-27B --local-dir qwen3.8-27b
 ```
 
-### Configuration
+If you don't want to download Qwen3.8-27B, you can also use a hosted paid API provider (you need available credits). We've provided a convenience script for this:
 
-A handful of values have to match the checkpoint exactly: the adapter rank
-and targets, the resolution, the timestep, which text-encoder layers are
-stacked, and the density transform. None is a tunable, and getting one wrong
-gives a model that loads, runs, and is quietly wrong.
+**Get a token.** At <https://huggingface.co/settings/tokens>, create one with permission to call Inference Providers.
 
-You do not set them. They are resolved per checkpoint, in this order:
-
-1. **what the weights encode.** Rank and the target module list are read off
-   the adapter state dict, so they cannot drift from the file.
-2. **`lgcount.json` beside the adapter**, for what weights cannot say
-   (resolution, timestep, text layers, density transform). `examples/lgcount.json`
-   is the released one.
-3. **the documented defaults** in `lgcount/config.py`, reached only when
-   neither of the above speaks.
-
-If the weights and the sidecar disagree, loading stops rather than picking
-one. A sidecar from a newer format version is refused rather than read under
-older rules. Anything can still be forced for an experiment:
-
-```python
-LGCounter(base, adapter, resolution=(384, 512))
+**Give it to the tool.** Login to the huggingface cli using the following script
+```bash
+huggingface-cli login # prompts, stores in ~/.cache/huggingface/token
 ```
 
-## Specifying what to count
+**Run it.** as follows:
+```bash
+# just the layout, as JSON on stdout
+python -m lgcount.upsample bowl.jpg "Jalapeno Pepper" --backend router
+```
 
-The simplest request is a class name, which becomes a layout covering the
-whole image:
+
+## Layout Construction: Specifying What to Count
+
+The simplest request is a class name, which becomes a layout covering the whole image:
 
 ```python
 from lgcount.layout import full_frame
-layout = full_frame("strawberries")
+layout = full_frame("strawberries") # Writes the simplest possible valid layout
 ```
 
-A fuller layout says more. Rows carry a role, a box and a description:
+A fuller layout is better, since it says more. Rows carry a role, a box and a description:
 
 ```python
 from lgcount import Layout
@@ -138,85 +128,44 @@ layout = Layout("female mallards", [
 ])
 ```
 
-Three roles exist. A **group** row bounds the region to count inside, a
-**target** row marks an example of the thing being counted, and a
-**distractor** row marks something that is not it. Rows compose freely: a
-layout may give a region alone, targets with no region, or all three.
+Three roles exist. A **group** row bounds the region to count inside, a **target** row marks an example of the thing being counted, and a **distractor** row marks something that is not it. Note that the rows compose freely and in any order: a layout may give a region alone, targets with no region, or all three.
 
-`examples/layout_mallard.json` is a complete one, and `Layout.from_json`
-loads it.
+`examples/layout_mallard.json` is a complete one, and `Layout.from_json` loads it.
 
 ### Coordinates
 
-Boxes are `[y1, x1, y2, x2]` on a 0–1000 canvas normalised **per axis**: y by
-the image height, x by the image width, independently. The encoding is
-aspect-invariant and carries no shape information.
+Boxes are `[y1, x1, y2, x2]` on a 0–1000 canvas normalised **per axis**: y by the image height, x by the image width, independently. The encoding is aspect-invariant and carries no shape information.
 
 Two things go wrong here and both are silent:
 
-* the axis order is **y first**, which is the opposite of most detectors and
-  of every VLM we tried. `layout.from_xyxy` converts.
+* the axis order is **y first**, which is the opposite of most detectors and of every VLM we tried. `layout.from_xyxy` converts.
 * boxes are not pixels. `layout.from_pixels` converts.
 
-Either mistake puts boxes in a corner, which reads as a model that cannot
-localise rather than as a unit error.
+Either mistake puts boxes in a corner, which reads as a model that cannot localise rather than as a unit error.
 
-## Getting layouts from a VLM
+## Extended Inference Procedures
 
-Any model that can name objects and draw boxes can write a layout. We used
-Qwen3.8-27B for the paper's numbers; the counter also reads layouts from
-models it was never trained against, at some cost (see the paper).
+### Tiling
 
-Whatever the source, convert its boxes into the convention above. The
-conventions we have measured:
-
-| source | order | range |
-|---|---|---|
-| Qwen3.8 `bbox_2d` | `[x1,y1,x2,y2]` | 0–1000, per axis |
-| InternVL3.5 (`<ref>` prompt) | `[x1,y1,x2,y2]` | 0–1000, per axis |
-| FLUX.3 upsampler | `[y1,x1,y2,x2]` | 0–1000, per axis |
-
-Decide normalised versus pixel by impossibility, never by a threshold: a
-coordinate larger than the image must be normalised, one above 1000 must be
-pixels. A fixed cutoff is unsound because a normalised box on a large image
-stays below any cutoff you pick.
-
-## What this repository does not include
-
-* **Training.** The adapter, the loss terms and the synthetic counterfactual
-  pipeline are described in the paper's supplementary material.
-* **The upsampler.** Bring your own layout, or your own VLM.
-
-## Tiling
-
-A forward pass sees a fixed number of tokens whatever the image, so the
-binding quantity is objects per token. Tiling raises the token budget per
-unit of image. It helps dense scenes and hurts sparse ones, which is why the
-deployed system takes a median rather than always tiling.
+A forward pass sees a fixed number of tokens whatever the image, so the binding quantity is objects per token. Tiling raises the token budget per unit of image. It helps dense scenes and hurts sparse ones, which is why the deployed system takes a median rather than always tiling.
 
 ```bash
 python demo.py --image shelf.jpg --category markers --tile \
     --upsampler_count 480 --base_model ... --lora ...
 ```
 
-`--tile` turns it on; the thresholds are not command-line arguments. The
-grid, the overlap, the two gates and the clamp are fitted constants that live
-in the checkpoint's recipe, because choosing your own silently changes the
-method. Override them explicitly if you are experimenting:
+`--tile` turns it on; the thresholds are not command-line arguments. The grid, the overlap, the two gates and the clamp are fitted constants that live in the checkpoint's recipe, because choosing your own silently changes the method. Override them explicitly if you are experimenting:
 
 ```python
 LGCounter(base, adapter, tile_gate_5=250.0)
 ```
 
-`--upsampler_count` does two jobs: it is the third member of the median, and
-it is the signal that selects the grid (above 400 a 5x5, above 1000 a 9x9).
-Without it there is no gate and the median reduces to the single pass, so the
-result is the untiled column of the paper's ladder.
+`--upsampler_count` does two jobs: it is the third member of the median, and it is the signal that selects the grid. Without it there is no gate and the median reduces to the single pass.
+
 
 ### Super-resolving the crops
 
-Tiling magnifies a crop back to the training resolution, so the crop's own
-detail is the ceiling on what magnification recovers. FSC-147 ships only a
+Tiling magnifies a crop back to the training resolution, so the crop's own detail is the ceiling on what magnification recovers. FSC-147 ships only a
 384px edition, so a 9x9 grid often asks Lanczos to invent detail that was
 never in the file.
 
@@ -225,14 +174,8 @@ python demo.py --image shelf.jpg --category markers --tile \
     --upsampler_count 1400 --upscale_dir upscales/ ...
 ```
 
-The directory is matched by basename, and a miss falls back to the original
-**per image** rather than failing, which is how the deployed system behaves.
-
-**This is the part most likely to make your numbers differ from the paper,
-so state what you did.** The reported results used SeedVR2 upscales
-pre-computed for **137 of the 1190** FSC-147 test images, the dense tail
-where magnification has something to work with. They were not applied to the
-rest.
+The directory is matched by basename, and a miss falls back to the original **per image** rather than failing, which is how the deployed system behaves. The reported results used SeedVR2 upscales pre-computed for **137 of the 1190** FSC-147 test images, the dense tail
+where magnification has something to work with. They were not applied to the rest.
 
 | what you run | how it relates to the paper |
 |---|---|
@@ -240,77 +183,38 @@ rest.
 | the released upscale directory | matches |
 | a different super-resolver, or the same one on every image | a different system, not a better-resourced one |
 
-To build that directory, see **`tools/precompute_upscales.md`**. It gives the
-exact model and arguments the paper used: SeedVR2-3B (Apache-2.0) at
-`--res_h 1466 --res_w 2000 --seed 666`, which targets a geometric mean of
-1712 rather than a fixed scale factor.
+To build that directory, see **`tools/precompute_upscales.md`**. It gives the exact model and arguments the paper used.
 
-No live super-resolver is bundled. A released SR model is a dependency most
-users will not want, and whichever one you pick is a deviation anyway, so
-pre-computing is both lighter and more honest. `upscale.Upscaler` has the
-hook if you want to wire one in.
+No live super-resolver is bundled. A released SR model is a dependency most users will not want, and whichever one you pick is a deviation anyway, so pre-computing is both lighter and more honest. `upscale.Upscaler` has the hook if you want to wire one in.
 
 ## Memory
+If you're under a memory constraint, you can try the following configurations. All three configurations give identical counts.
 
-Almost all of it is weights. Measured at batch 1:
-
-| component | |
-|---|---|
-| transformer | 11 GB |
-| text encoder | 8.3 GB |
-| VAE + adapter | < 1 GB |
-
-| configuration | peak (measured) | fits |
+| you have | run it this way | peak (measured) |
 |---|---|---|
-| default | **20.44 GiB** | 24 GB card |
-| `--low_memory` / `--context` | **12.36 GiB** | 16 GB card |
-
-Both give identical counts: across the same images the default and
-`--low_memory` agreed to five decimal places, so the saving costs nothing in
-accuracy.
-
-The text encoder is 41% of that, for work that finishes before the
-transformer runs, so there are two ways to not pay for it:
+| **24 GB or more** | nothing extra | 20.4 GiB |
+| **16 GB** | add `--low_memory` | 12.4 GiB |
+| **16 GB, many images** | `--context`, below | 12.4 GiB, no encoder load |
 
 ```bash
-# encode once, then never load the text encoder again
+python demo.py --image 13.jpg --layout 13__Gala_Apple.json --low_memory ...
+```
+
+`--low_memory` frees the text encoder once captions are encoded, so encode them all before any forward pass. 12 GiB is the floor at full precision and below that needs quantisation, which changes the numerics.
+
+Another strategy would be to do the text encoder's work upfront. Take the layout, pass it to the text encoder, save it as a `.pt` file, and then pass that `.pt` file to the counter directly:
+
+```bash
+# 1. loads ONLY the text encoder -- the transformer is never constructed
 python tools/encode_layouts.py --base_model ... --lora ... \
     --layouts examples/lookalikes --out contexts.pt
 
+# 2. loads ONLY the VAE and transformer
 python demo.py --image 13.jpg --context contexts.pt --key 13__Gala_Apple ...
-python demo_lookalikes.py --context contexts.pt ...        # all 23 at once
-
-# or encode on the fly and free it before the transformer loads
-python demo.py --image 13.jpg --layout ... --low_memory ...
 ```
 
-Both make the peak the larger of the two models rather than their sum.
-`--context` additionally skips the encoder's load time entirely.
-
-Under `--low_memory` the encoder is freed once the captions are encoded, so
-**every caption has to be encoded before any forward pass**. `count_many()`
-does both phases for you and is the supported path; `count()` is for
-one-offs. A per-image loop under `--low_memory` will raise rather than
-silently reload.
-
-## Reproducing
-
-The caption grammar in `layout.render_caption` is part of the model. The
-counter was trained on one phrasing, and the same boxes rendered differently
-are a different conditioning signal. If you change it, measure the change.
-
-```bash
-python demo.py --image basket.jpg --category strawberries \
-    --base_model path/to/flux-3-image-klein --lora lgcount.safetensors
-```
-
-Known-answer tests for the parts that fail silently — latent packing,
-the density transform, the coordinate conversion, and whether the prose tags
-resolve to table rows:
-
-```bash
-python -m pytest tests/
-```
+A key is the layout's filename without `.json`, so `13__Gala_Apple.json` becomes `--key 13__Gala_Apple`. One file holds as many as you like, and
+since a context is per-layout rather than per-image, the same entry serves every image you pair that layout with.
 
 ## Licence
 
@@ -330,9 +234,10 @@ processing are prohibited by the backbone's licence, not merely by ours.
 ## Citation
 
 ```bibtex
-@inproceedings{lgcount,
-  title     = {LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting},
-  booktitle = {CVPR},
-  year      = {2027}
+@article{d2026lgcount,
+  title={LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting},
+  author={D'Alessandro, Adriano and Mahdavi-Amiri, Ali and Hamarneh, Ghassan},
+  journal={arXiv:2611.33344},
+  year={2026}
 }
 ```
