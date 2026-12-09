@@ -8,10 +8,10 @@
 [![Data](https://img.shields.io/badge/download-lookalikes-blue)](https://dalessandro.dev/datasets/lookalikes/) 
 
 > [!NOTE]
-> The results from the paper are simply what I could achieve given the project timeline and dataset constraints. I think the model has a much higher performance bound with more data and better loss functions. I strongly encourage people to explore extensions to this work 🙂 
+> The results from the paper are simply what I could achieve given the project timeline and dataset constraints. I think the model has a much higher performance bound with more data and better loss functions. I strongly encourage people to explore extensions to this work 🙂
 
 
-# LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting
+# 🧾 LGCount: Layout-Guided Zero-Shot Object Counting
 
 This project uses a vision-language model, known as the prompt upsampler, to write a structured layout for a specific image specifying what to count, where, and what to ignore. It then uses this layout as conditioning for a diffusion model adapted into a single-step counter, which turns that layout into a density map (i.e. it integrates to the count). This repository currently only provides the inference path, but we will add more infrastructure over time. 
 
@@ -37,16 +37,36 @@ pred.density.sum()         # the same number; the map IS the prediction
 To get the full effect, Stage 1 needs the Qwen3.8-27B weights (~52 GB) and a GPU to put them on; a hosted backend exists for when you have neither. The two stages are separate models joined by text, so you can supply the layout from anywhere — a harvested JSON, your own detector, another VLM.
 
 
-## Upsampler-Free Demo Code
-Don't want to download an upsampler (like QWEN3.8) to test out LGCount? Don't worry! We have provided a demo script for counter-only inference for 10 example images, each holding two or more visually similar categories, and we supply multiple layouts for each image to show how the counting model modifies the density map based on the layout. This script provides the simplest inference process from the paper, excluding more computationally expensive inference techniques like tiling.
+## 🎬 Upsampler-Free Demo Options
+
+
+
+Don't want to download an upsampler (like QWEN3.8) to test out LGCount? Don't worry! We have provided two options for experimenting with the underlying counter. In this case, **YOU** would be the upsampler 🙂. There are also example images and their prompts, which can be found under `examples/lookalikes/`, with `.json` files containing the layouts for each respective image (again, there will be more than one).
+
+### Hugging Face Upsampler-Free Demo (Run it in a Hugging Face Space)
+We have provided a (somewhat limited) Huggingface Space to demonstrate the Counter. You can find the link below:
+
+&nbsp;&nbsp;[![Weights](https://img.shields.io/badge/HuggingFace-Demo-yellow?style=for-the-badge&logo=huggingface&logoColor=yellow)](https://huggingface.co/spaces/adriano-dalessandro/lgcount)
+
+To use the interface, the simplest option is to add an image from `examples/lookalikes/` and the companion layout as a `.json` file, which can be placed where the red arrow points in the example below. This will auto-populate all of the fields. You can otherwise add your own layout and descriptions, but it's slightly time consuming to fill it out yourself and an upsampler tends to provide better descriptions!
+
+> [!WARNING]
+> Dense mixed scenes with very visually similar categories are a known limitation of our method and we don't claim to perfectly solve this under all settings. Sometimes, it requires tweaking the prompt a bit to get it working, so if your handcrafted layout doesn't work for the demo below when analyzing very hard scenes, give it a few tries with different naming conventions and descriptions! 
+
+![banner](./asset_demo_demo.png)
+
+### Upsampler-Free Demo Code (Run It yourself)
+
+We provide a demo script for counter-only inference for 10 example images, each holding two or more visually similar categories, and we supply multiple layouts for each image to show how the counting model modifies the density map based on the layout. This script provides the simplest inference process from the paper, excluding more computationally expensive inference techniques like tiling.
+
 ```bash
 python demo_lookalikes.py --base_model /path/to/flux-3-image-klein \
     --lora weights/lgcount_e5c.safetensors
 ```
 
-These example images and their prompts can be found under `examples/lookalikes/`, with `.json` files containing the layouts for each respective image (again, there will be more than one).
 
-## Install
+
+## 🛠️ Install
 
 The basic setup is outlined below. We have only tested this with Python 3.11, which is what `diffusers` 0.42+ requires. You will also need checkpoints for the backbone, the adapter, and possibly a VLM (we use QWEN3.8).
 
@@ -102,7 +122,7 @@ python -m lgcount.upsample bowl.jpg "Jalapeno Pepper" --backend router
 ```
 
 
-## Layout Construction: Specifying What to Count
+## 🔢 Layout Construction: Specifying What to Count
 
 The simplest request is a class name, which becomes a layout covering the whole image:
 
@@ -142,7 +162,7 @@ Two things go wrong here and both are silent:
 
 Either mistake puts boxes in a corner, which reads as a model that cannot localise rather than as a unit error.
 
-## Extended Inference Procedures
+## 🧱 Extended Inference Procedures
 
 ### Tiling
 
@@ -184,7 +204,7 @@ To build that directory, see **`tools/precompute_upscales.md`**. It gives the ex
 
 No live super-resolver is bundled. A released SR model is a dependency most users will not want, and whichever one you pick is a deviation anyway, so pre-computing is both lighter and more honest. `upscale.Upscaler` has the hook if you want to wire one in.
 
-## Memory
+## 🧮 Memory
 If you're under a memory constraint, you can try the following configurations. All three configurations give identical counts.
 
 | you have | run it this way | peak (measured) |
