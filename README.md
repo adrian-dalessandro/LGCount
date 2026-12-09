@@ -2,10 +2,10 @@
 
 
 
-[![HuggingFace Demo](https://img.shields.io/badge/HuggingFace-Demo-yellow?style=for-the-badge&logo=huggingface&logoColor=yellow)](https://huggingface.co/spaces/adriano-dalessandro/lgcount) &nbsp;
-[![arXiv](https://img.shields.io/badge/arXiv-2611.33344-b31b1b.svg?style=for-the-badge)](https://arxiv.org/abs/2611.33344) &nbsp;
-[![Weights](https://img.shields.io/badge/download-weights-brightgreen?style=for-the-badge)](https://drive.google.com/drive/folders/1Yg328F3AFhar0_D9jE7coXFWfGqswWx2?usp=drive_link) &nbsp;
-[![Data](https://img.shields.io/badge/download-lookalikes-blue?style=for-the-badge)](https://dalessandro.dev/datasets/lookalikes/) 
+[![HuggingFace Demo](https://img.shields.io/badge/HuggingFace-Demo-yellow?logo=huggingface&logoColor=yellow)](https://huggingface.co/spaces/adriano-dalessandro/lgcount) &nbsp;
+[![arXiv](https://img.shields.io/badge/arXiv-2611.33344-b31b1b.svg)](https://arxiv.org/abs/2611.33344) &nbsp;
+[![Weights](https://img.shields.io/badge/download-weights-brightgreen)](https://drive.google.com/drive/folders/1Yg328F3AFhar0_D9jE7coXFWfGqswWx2?usp=drive_link) &nbsp;
+[![Data](https://img.shields.io/badge/download-lookalikes-blue)](https://dalessandro.dev/datasets/lookalikes/) 
 
 > [!NOTE]
 > The results from the paper are simply what I could achieve given the project timeline and dataset constraints. I think the model has a much higher performance bound with more data and better loss functions. I strongly encourage people to explore extensions to this work 🙂
