@@ -1,0 +1,126 @@
+{
+ "category": "Habanero Pepper",
+ "rows": [
+  {
+   "id": "habanero_pepper_group_1",
+   "role": "group",
+   "bbox": [
+    0.0,
+    0.0,
+    998.0,
+    996.0
+   ],
+   "desc": "The group of Habanero Pepper in the scene."
+  },
+  {
+   "id": "habanero_pepper_1",
+   "role": "target",
+   "bbox": [
+    41.0,
+    837.0,
+    221.0,
+    991.0
+   ],
+   "desc": "Bright orange habanero pepper with curved stem, top right"
+  },
+  {
+   "id": "habanero_pepper_2",
+   "role": "target",
+   "bbox": [
+    95.0,
+    162.0,
+    258.0,
+    345.0
+   ],
+   "desc": "Yellow-green lobed habanero pepper with a short stem, top left"
+  },
+  {
+   "id": "habanero_pepper_3",
+   "role": "target",
+   "bbox": [
+    353.0,
+    500.0,
+    501.0,
+    677.0
+   ],
+   "desc": "Orange habanero pepper with green calyx, center"
+  },
+  {
+   "id": "habanero_pepper_4",
+   "role": "target",
+   "bbox": [
+    438.0,
+    42.0,
+    592.0,
+    277.0
+   ],
+   "desc": "Orange habanero pepper with green stem, left side"
+  },
+  {
+   "id": "habanero_pepper_5",
+   "role": "target",
+   "bbox": [
+    642.0,
+    775.0,
+    801.0,
+    956.0
+   ],
+   "desc": "Orange habanero pepper, lower right"
+  },
+  {
+   "id": "habanero_pepper_6",
+   "role": "target",
+   "bbox": [
+    781.0,
+    78.0,
+    998.0,
+    404.0
+   ],
+   "desc": "Green lobed habanero pepper with long stem, bottom left"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    701.0,
+    574.0,
+    972.0,
+    915.0
+   ],
+   "desc": "Long dark green jalapeno pepper with stem, bottom right (not a habanero)"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    727.0,
+    357.0,
+    958.0,
+    677.0
+   ],
+   "desc": "Long dark green jalapeno pepper, bottom center (not a habanero)"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    345.0,
+    277.0,
+    595.0,
+    565.0
+   ],
+   "desc": "Long smooth dark green jalapeno pepper, center (not a habanero)"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    107.0,
+    627.0,
+    281.0,
+    853.0
+   ],
+   "desc": "Long dark green jalapeno pepper, upper right (not a habanero)"
+  }
+ ]
+}

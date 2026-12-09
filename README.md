@@ -149,7 +149,7 @@ layout = Layout("female mallards", [
 
 Three roles exist. A **group** row bounds the region to count inside, a **target** row marks an example of the thing being counted, and a **distractor** row marks something that is not it. Note that the rows compose freely and in any order: a layout may give a region alone, targets with no region, or all three.
 
-`examples/layout_mallard.json` is a complete one, and `Layout.from_json` loads it.
+`examples/lookalikes/{fname}.json` is a complete one, and `Layout.from_json` loads it.
 
 ### Coordinates
 

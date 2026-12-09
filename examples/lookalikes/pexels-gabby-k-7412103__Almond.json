@@ -1,0 +1,126 @@
+{
+ "category": "Almond",
+ "rows": [
+  {
+   "id": "almond_group_1",
+   "role": "group",
+   "bbox": [
+    481.0,
+    103.0,
+    878.0,
+    403.0
+   ],
+   "desc": "The group of Almond in the scene."
+  },
+  {
+   "id": "almond_1",
+   "role": "target",
+   "bbox": [
+    497.0,
+    113.0,
+    548.0,
+    168.0
+   ],
+   "desc": "Brown oval almond with pointed tip at top-left of the nut cluster"
+  },
+  {
+   "id": "almond_2",
+   "role": "target",
+   "bbox": [
+    501.0,
+    349.0,
+    553.0,
+    388.0
+   ],
+   "desc": "Brown almond on the upper-right edge of the cluster"
+  },
+  {
+   "id": "almond_3",
+   "role": "target",
+   "bbox": [
+    538.0,
+    309.0,
+    578.0,
+    372.0
+   ],
+   "desc": "Brown almond in the middle-right of the cluster"
+  },
+  {
+   "id": "almond_4",
+   "role": "target",
+   "bbox": [
+    598.0,
+    103.0,
+    645.0,
+    162.0
+   ],
+   "desc": "Brown almond on the left edge of the cluster"
+  },
+  {
+   "id": "almond_5",
+   "role": "target",
+   "bbox": [
+    690.0,
+    318.0,
+    745.0,
+    374.0
+   ],
+   "desc": "Brown almond on the lower-right of the cluster"
+  },
+  {
+   "id": "almond_6",
+   "role": "target",
+   "bbox": [
+    835.0,
+    240.0,
+    878.0,
+    309.0
+   ],
+   "desc": "Brown almond at the very bottom tip of the cluster"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    697.0,
+    881.0,
+    935.0,
+    999.0
+   ],
+   "desc": "Cluster of dark raisins, bottom-right corner"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    122.0,
+    328.0,
+    215.0,
+    446.0
+   ],
+   "desc": "Orange dried apricot half, top-center"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    65.0,
+    458.0,
+    165.0,
+    540.0
+   ],
+   "desc": "Cracked walnut pieces, top-center"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    35.0,
+    722.0,
+    115.0,
+    822.0
+   ],
+   "desc": "Green pistachios in their shells, top-right"
+  }
+ ]
+}

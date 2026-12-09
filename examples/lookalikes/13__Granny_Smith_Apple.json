@@ -1,0 +1,104 @@
+{
+ "category": "Granny Smith Apple",
+ "rows": [
+  {
+   "id": "granny_smith_apple_group_1",
+   "role": "group",
+   "bbox": [
+    270.0,
+    0.0,
+    998.0,
+    998.0
+   ],
+   "desc": "The group of Granny Smith Apple in the scene."
+  },
+  {
+   "id": "granny_smith_apple_1",
+   "role": "target",
+   "bbox": [
+    270.0,
+    0.0,
+    460.0,
+    100.0
+   ],
+   "desc": "Bright green Granny Smith apple at the upper-left edge of the green cluster, smooth skin with subtle yellowish tint."
+  },
+  {
+   "id": "granny_smith_apple_2",
+   "role": "target",
+   "bbox": [
+    270.0,
+    170.0,
+    440.0,
+    345.0
+   ],
+   "desc": "Round green Granny Smith apple near the top-center of the green pile, slightly glossy surface."
+  },
+  {
+   "id": "granny_smith_apple_3",
+   "role": "target",
+   "bbox": [
+    430.0,
+    40.0,
+    645.0,
+    265.0
+   ],
+   "desc": "Prominent green Granny Smith apple in the mid-left, with visible stem cavity and uniform lime-green color."
+  },
+  {
+   "id": "granny_smith_apple_4",
+   "role": "target",
+   "bbox": [
+    435.0,
+    305.0,
+    625.0,
+    535.0
+   ],
+   "desc": "Central green Granny Smith apple, plump and smooth, sitting among other green apples."
+  },
+  {
+   "id": "granny_smith_apple_5",
+   "role": "target",
+   "bbox": [
+    650.0,
+    815.0,
+    815.0,
+    975.0
+   ],
+   "desc": "Green Granny Smith apple on the right side, round shape with even green coloring."
+  },
+  {
+   "id": "granny_smith_apple_6",
+   "role": "target",
+   "bbox": [
+    700.0,
+    22.0,
+    925.0,
+    265.0
+   ],
+   "desc": "Large green Granny Smith apple in the lower-left foreground, softly focused with pale green hue."
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    0.0,
+    0.0,
+    470.0,
+    998.0
+   ],
+   "desc": "Cluster of red and yellowish-red apples at the top of the image, NOT Granny Smith apples."
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    40.0,
+    205.0,
+    225.0,
+    405.0
+   ],
+   "desc": "Individual red-streaked apple in the upper cluster, clearly not a green Granny Smith."
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "category": "Jalapeno Pepper",
+ "rows": [
+  {
+   "id": "jalapeno_pepper_group_1",
+   "role": "group",
+   "bbox": [
+    0.0,
+    285.0,
+    968.0,
+    994.0
+   ],
+   "desc": "The group of Jalapeno Pepper in the scene."
+  },
+  {
+   "id": "jalapeno_pepper_1",
+   "role": "target",
+   "bbox": [
+    0.0,
+    394.0,
+    127.0,
+    571.0
+   ],
+   "desc": "Long smooth green pepper at top center, pointed end, jalapeno shape"
+  },
+  {
+   "id": "jalapeno_pepper_2",
+   "role": "target",
+   "bbox": [
+    36.0,
+    626.0,
+    274.0,
+    916.0
+   ],
+   "desc": "Long green jalapeno angled diagonally in upper-right with stem"
+  },
+  {
+   "id": "jalapeno_pepper_3",
+   "role": "target",
+   "bbox": [
+    58.0,
+    292.0,
+    226.0,
+    551.0
+   ],
+   "desc": "Elongated dark green pepper in upper-left area with glossy skin"
+  },
+  {
+   "id": "jalapeno_pepper_4",
+   "role": "target",
+   "bbox": [
+    226.0,
+    656.0,
+    352.0,
+    991.0
+   ],
+   "desc": "Dark green slender jalapeno lying horizontally mid-right"
+  },
+  {
+   "id": "jalapeno_pepper_5",
+   "role": "target",
+   "bbox": [
+    638.0,
+    357.0,
+    958.0,
+    679.0
+   ],
+   "desc": "Fat smooth green jalapeno in lower-center with rounded body"
+  },
+  {
+   "id": "jalapeno_pepper_6",
+   "role": "target",
+   "bbox": [
+    700.0,
+    559.0,
+    966.0,
+    944.0
+   ],
+   "desc": "Long green jalapeno with long stem in lower-right"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    784.0,
+    77.0,
+    998.0,
+    407.0
+   ],
+   "desc": "Green blocky bell pepper at bottom with long stem"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    538.0,
+    564.0,
+    744.0,
+    854.0
+   ],
+   "desc": "Light green lobed pepper in mid-right, bell type"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    418.0,
+    42.0,
+    590.0,
+    277.0
+   ],
+   "desc": "Orange lobed bell pepper on left side"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    590.0,
+    0.0,
+    766.0,
+    172.0
+   ],
+   "desc": "Orange rounded pepper at lower-left"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    36.0,
+    836.0,
+    220.0,
+    991.0
+   ],
+   "desc": "Orange rounded pepper at top right, bell-pepper type"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    86.0,
+    172.0,
+    246.0,
+    347.0
+   ],
+   "desc": "Small yellow-orange blocky pepper, not a jalapeno"
+  },
+  {
+   "id": "exclude_7",
+   "role": "distractor",
+   "bbox": [
+    708.0,
+    122.0,
+    842.0,
+    327.0
+   ],
+   "desc": "Red-orange pepper in lower-left with green stem"
+  },
+  {
+   "id": "exclude_8",
+   "role": "distractor",
+   "bbox": [
+    286.0,
+    866.0,
+    410.0,
+    996.0
+   ],
+   "desc": "Bright red blocky pepper on right edge"
+  }
+ ]
+}

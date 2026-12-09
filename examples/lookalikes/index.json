@@ -1,0 +1,194 @@
+[
+ {
+  "image": "10366380585_4822ea5038_o.jpg",
+  "image_md5": "69937806e2664a95cd91befdbffc1206",
+  "queries": [
+   {
+    "category": "Cayenne Pepper",
+    "layout": "10366380585_4822ea5038_o__Cayenne_Pepper.json",
+    "source_file": "Cayenne__10366380585_4822ea5038_o.jpg",
+    "source_md5": "69937806e2664a95cd91befdbffc1206"
+   },
+   {
+    "category": "Habanero Pepper",
+    "layout": "10366380585_4822ea5038_o__Habanero_Pepper.json",
+    "source_file": "Habanero__10366380585_4822ea5038_o.jpg",
+    "source_md5": "69937806e2664a95cd91befdbffc1206"
+   },
+   {
+    "category": "Jalapeno Pepper",
+    "layout": "10366380585_4822ea5038_o__Jalapeno_Pepper.json",
+    "source_file": "Jalapeno__10366380585_4822ea5038_o.jpg",
+    "source_md5": "69937806e2664a95cd91befdbffc1206"
+   },
+   {
+    "category": "Poblano Pepper",
+    "layout": "10366380585_4822ea5038_o__Poblano_Pepper.json",
+    "source_file": "Poblano__10366380585_4822ea5038_o.jpg",
+    "source_md5": "69937806e2664a95cd91befdbffc1206"
+   }
+  ]
+ },
+ {
+  "image": "10895848985.jpg",
+  "image_md5": "0c26ab1d9e718888f2ed7c8863ba7ab0",
+  "queries": [
+   {
+    "category": "Female Mallard Duck",
+    "layout": "10895848985__Female_Mallard_Duck.json",
+    "source_file": "Female_Mallard_Duck__10895848985.jpg",
+    "source_md5": "0c26ab1d9e718888f2ed7c8863ba7ab0"
+   },
+   {
+    "category": "Male Mallard Duck",
+    "layout": "10895848985__Male_Mallard_Duck.json",
+    "source_file": "Male_Mallard_Duck__10895848985.jpg",
+    "source_md5": "0c26ab1d9e718888f2ed7c8863ba7ab0"
+   }
+  ]
+ },
+ {
+  "image": "13.jpg",
+  "image_md5": "b380ffc343180b6850567218fb57ea97",
+  "queries": [
+   {
+    "category": "Gala Apple",
+    "layout": "13__Gala_Apple.json",
+    "source_file": "Gala__13.jpg",
+    "source_md5": "b380ffc343180b6850567218fb57ea97"
+   },
+   {
+    "category": "Granny Smith Apple",
+    "layout": "13__Granny_Smith_Apple.json",
+    "source_file": "Granny_Smith__13.jpg",
+    "source_md5": "b380ffc343180b6850567218fb57ea97"
+   }
+  ]
+ },
+ {
+  "image": "27512877571.jpg",
+  "image_md5": "8e4e5a71a386019313a6a67428c859ce",
+  "queries": [
+   {
+    "category": "Baby Blue Eyes Flower",
+    "layout": "27512877571__Baby_Blue_Eyes_Flower.json",
+    "source_file": "Baby_Blue_Eyes__27512877571.jpg",
+    "source_md5": "8e4e5a71a386019313a6a67428c859ce"
+   },
+   {
+    "category": "California Poppy Flower",
+    "layout": "27512877571__California_Poppy_Flower.json",
+    "source_file": "California_poppy__27512877571.jpg",
+    "source_md5": "8e4e5a71a386019313a6a67428c859ce"
+   }
+  ]
+ },
+ {
+  "image": "3954999841_37fb00e81e_o.jpg",
+  "image_md5": "29d92dd2fb896afa631088f8b911f742",
+  "queries": [
+   {
+    "category": "Habanero Pepper",
+    "layout": "3954999841_37fb00e81e_o__Habanero_Pepper.json",
+    "source_file": "Habanero__3954999841_37fb00e81e_o.jpg",
+    "source_md5": "29d92dd2fb896afa631088f8b911f742"
+   },
+   {
+    "category": "Jalapeno Pepper",
+    "layout": "3954999841_37fb00e81e_o__Jalapeno_Pepper.json",
+    "source_file": "Jalapeno__3954999841_37fb00e81e_o.jpg",
+    "source_md5": "29d92dd2fb896afa631088f8b911f742"
+   }
+  ]
+ },
+ {
+  "image": "8.jpg",
+  "image_md5": "499b5e4d31fbd9a0cafa467ccf095d38",
+  "queries": [
+   {
+    "category": "Fusilli Pasta",
+    "layout": "8__Fusilli_Pasta.json",
+    "source_file": "Fusilli__8.jpg",
+    "source_md5": "499b5e4d31fbd9a0cafa467ccf095d38"
+   },
+   {
+    "category": "Penne Pasta",
+    "layout": "8__Penne_Pasta.json",
+    "source_file": "Penne__8.jpg",
+    "source_md5": "499b5e4d31fbd9a0cafa467ccf095d38"
+   }
+  ]
+ },
+ {
+  "image": "pexels-cristian-rojas-7947793.jpg",
+  "image_md5": "da072a32bc7bc10bac6fa11f20059cbb",
+  "queries": [
+   {
+    "category": "Polished Finish Gemstone",
+    "layout": "pexels-cristian-rojas-7947793__Polished_Finish_Gemstone.json",
+    "source_file": "Polished_Finish__pexels-cristian-rojas-7947793.jpg",
+    "source_md5": "da072a32bc7bc10bac6fa11f20059cbb"
+   },
+   {
+    "category": "Raw Finish Gemstone",
+    "layout": "pexels-cristian-rojas-7947793__Raw_Finish_Gemstone.json",
+    "source_file": "Raw_Finish__pexels-cristian-rojas-7947793.jpg",
+    "source_md5": "da072a32bc7bc10bac6fa11f20059cbb"
+   }
+  ]
+ },
+ {
+  "image": "pexels-diego-pontes-901015-2323398_1.jpg",
+  "image_md5": "283ad6d179f955d925c9200bc3f3c2cb",
+  "queries": [
+   {
+    "category": "Maki Roll Sushi",
+    "layout": "pexels-diego-pontes-901015-2323398_1__Maki_Roll_Sushi.json",
+    "source_file": "Maki_Roll__pexels-diego-pontes-901015-2323398_1.jpg",
+    "source_md5": "283ad6d179f955d925c9200bc3f3c2cb"
+   },
+   {
+    "category": "Nigiri Sushi",
+    "layout": "pexels-diego-pontes-901015-2323398_1__Nigiri_Sushi.json",
+    "source_file": "Nigiri__pexels-diego-pontes-901015-2323398_1.jpg",
+    "source_md5": "283ad6d179f955d925c9200bc3f3c2cb"
+   }
+  ]
+ },
+ {
+  "image": "pexels-gabby-k-7412103.jpg",
+  "image_md5": "18f451154068037c7db0da639cc6f305",
+  "queries": [
+   {
+    "category": "Almond",
+    "layout": "pexels-gabby-k-7412103__Almond.json",
+    "source_file": "Almonds__pexels-gabby-k-7412103.jpg",
+    "source_md5": "18f451154068037c7db0da639cc6f305"
+   },
+   {
+    "category": "Pistachio",
+    "layout": "pexels-gabby-k-7412103__Pistachio.json",
+    "source_file": "Pistachios__pexels-gabby-k-7412103.jpg",
+    "source_md5": "18f451154068037c7db0da639cc6f305"
+   }
+  ]
+ },
+ {
+  "image": "pexels-nadin-sh-78971847-31688223.jpg",
+  "image_md5": "86d8b38c3353eeef317be3fa2e8f6b01",
+  "queries": [
+   {
+    "category": "Chicken Egg",
+    "layout": "pexels-nadin-sh-78971847-31688223__Chicken_Egg.json",
+    "source_file": "Chicken_Eggs__pexels-nadin-sh-78971847-31688223.jpg",
+    "source_md5": "86d8b38c3353eeef317be3fa2e8f6b01"
+   },
+   {
+    "category": "Quail Egg",
+    "layout": "pexels-nadin-sh-78971847-31688223__Quail_Egg.json",
+    "source_file": "Quail_Eggs__pexels-nadin-sh-78971847-31688223.jpg",
+    "source_md5": "86d8b38c3353eeef317be3fa2e8f6b01"
+   }
+  ]
+ }
+]

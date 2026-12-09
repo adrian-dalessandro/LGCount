@@ -1,0 +1,137 @@
+{
+ "category": "Habanero Pepper",
+ "rows": [
+  {
+   "id": "habanero_pepper_group_1",
+   "role": "group",
+   "bbox": [
+    510.0,
+    0.0,
+    985.0,
+    995.0
+   ],
+   "desc": "The group of Habanero Pepper in the scene."
+  },
+  {
+   "id": "habanero_pepper_1",
+   "role": "target",
+   "bbox": [
+    525.0,
+    908.0,
+    650.0,
+    995.0
+   ],
+   "desc": "Red habanero pepper, plump with short green stem"
+  },
+  {
+   "id": "habanero_pepper_2",
+   "role": "target",
+   "bbox": [
+    555.0,
+    28.0,
+    650.0,
+    105.0
+   ],
+   "desc": "Orange, rounded, slightly wrinkled habanero pepper with green stem"
+  },
+  {
+   "id": "habanero_pepper_3",
+   "role": "target",
+   "bbox": [
+    595.0,
+    108.0,
+    720.0,
+    203.0
+   ],
+   "desc": "Glossy orange habanero pepper, plump and rounded"
+  },
+  {
+   "id": "habanero_pepper_4",
+   "role": "target",
+   "bbox": [
+    680.0,
+    768.0,
+    770.0,
+    858.0
+   ],
+   "desc": "Red, rounded, wrinkled habanero-type pepper with green stem"
+  },
+  {
+   "id": "habanero_pepper_5",
+   "role": "target",
+   "bbox": [
+    745.0,
+    872.0,
+    900.0,
+    942.0
+   ],
+   "desc": "Red rounded habanero pepper, glossy skin"
+  },
+  {
+   "id": "habanero_pepper_6",
+   "role": "target",
+   "bbox": [
+    770.0,
+    131.0,
+    935.0,
+    262.0
+   ],
+   "desc": "Orange habanero pepper with long curved green stem"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    30.0,
+    665.0,
+    525.0,
+    992.0
+   ],
+   "desc": "Pile of green and dark-brown bell/pepper types, not habaneros"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    515.0,
+    378.0,
+    960.0,
+    703.0
+   ],
+   "desc": "Pile of green jalapeno peppers, not habaneros"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    60.0,
+    0.0,
+    470.0,
+    350.0
+   ],
+   "desc": "Pile of long thin red cayenne/serrano peppers, not habaneros"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    40.0,
+    500.0,
+    430.0,
+    695.0
+   ],
+   "desc": "Pile of medium red serrano/cayenne peppers, not habaneros"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    105.0,
+    338.0,
+    455.0,
+    500.0
+   ],
+   "desc": "Pile of small yellow tapered peppers, not habaneros"
+  }
+ ]
+}

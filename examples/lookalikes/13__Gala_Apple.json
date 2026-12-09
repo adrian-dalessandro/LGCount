@@ -1,0 +1,115 @@
+{
+ "category": "Gala Apple",
+ "rows": [
+  {
+   "id": "gala_apple_group_1",
+   "role": "group",
+   "bbox": [
+    0.0,
+    0.0,
+    532.0,
+    998.0
+   ],
+   "desc": "The group of Gala Apple in the scene."
+  },
+  {
+   "id": "gala_apple_1",
+   "role": "target",
+   "bbox": [
+    51.0,
+    213.0,
+    232.0,
+    392.0
+   ],
+   "desc": "A red Gala apple with yellow striping and visible stem cavity, near the top center."
+  },
+  {
+   "id": "gala_apple_2",
+   "role": "target",
+   "bbox": [
+    92.0,
+    742.0,
+    214.0,
+    885.0
+   ],
+   "desc": "A pinkish-red apple on the upper right portion of the red cluster."
+  },
+  {
+   "id": "gala_apple_3",
+   "role": "target",
+   "bbox": [
+    95.0,
+    55.0,
+    220.0,
+    177.0
+   ],
+   "desc": "A reddish-pink apple with yellowish blush, sitting on the left side of the upper red apple pile."
+  },
+  {
+   "id": "gala_apple_4",
+   "role": "target",
+   "bbox": [
+    138.0,
+    417.0,
+    268.0,
+    562.0
+   ],
+   "desc": "A yellow-red Gala apple in the center of the red cluster, stem cavity visible."
+  },
+  {
+   "id": "gala_apple_5",
+   "role": "target",
+   "bbox": [
+    168.0,
+    732.0,
+    313.0,
+    892.0
+   ],
+   "desc": "A red Gala apple with yellow mottling, on the right-middle of the red pile."
+  },
+  {
+   "id": "gala_apple_6",
+   "role": "target",
+   "bbox": [
+    268.0,
+    462.0,
+    381.0,
+    597.0
+   ],
+   "desc": "A red apple lower in the center of the red pile, near the boundary with green apples."
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    650.0,
+    252.0,
+    862.0,
+    467.0
+   ],
+   "desc": "A green apple in the lower center, a different variety from the red Galas."
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    437.0,
+    55.0,
+    642.0,
+    277.0
+   ],
+   "desc": "A green apple in the lower-left, clearly not a red Gala variety."
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    445.0,
+    322.0,
+    615.0,
+    532.0
+   ],
+   "desc": "A green apple in the middle of the green pile, not a Gala apple."
+  }
+ ]
+}

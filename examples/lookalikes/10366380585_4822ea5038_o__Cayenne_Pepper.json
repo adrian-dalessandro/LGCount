@@ -1,0 +1,148 @@
+{
+ "category": "Cayenne Pepper",
+ "rows": [
+  {
+   "id": "cayenne_pepper_group_1",
+   "role": "group",
+   "bbox": [
+    12.0,
+    0.0,
+    468.0,
+    350.0
+   ],
+   "desc": "The group of Cayenne Pepper in the scene."
+  },
+  {
+   "id": "cayenne_pepper_1",
+   "role": "target",
+   "bbox": [
+    105.0,
+    42.0,
+    415.0,
+    201.0
+   ],
+   "desc": "Long, slender bright red pepper with a green stem, part of the top-left cluster"
+  },
+  {
+   "id": "cayenne_pepper_2",
+   "role": "target",
+   "bbox": [
+    121.0,
+    91.0,
+    421.0,
+    308.0
+   ],
+   "desc": "Long red cayenne pepper lying diagonally across the cluster"
+  },
+  {
+   "id": "cayenne_pepper_3",
+   "role": "target",
+   "bbox": [
+    121.0,
+    152.0,
+    250.0,
+    310.0
+   ],
+   "desc": "Long red cayenne pepper near the top of the cluster"
+  },
+  {
+   "id": "cayenne_pepper_4",
+   "role": "target",
+   "bbox": [
+    187.0,
+    213.0,
+    335.0,
+    335.0
+   ],
+   "desc": "Slender red pepper with a green cap on the right side of the cluster"
+  },
+  {
+   "id": "cayenne_pepper_5",
+   "role": "target",
+   "bbox": [
+    193.0,
+    122.0,
+    375.0,
+    252.0
+   ],
+   "desc": "Medium-length red pepper tucked within the cluster"
+  },
+  {
+   "id": "cayenne_pepper_6",
+   "role": "target",
+   "bbox": [
+    338.0,
+    0.0,
+    468.0,
+    122.0
+   ],
+   "desc": "Curved red cayenne pepper at the bottom-left edge of the cluster"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    15.0,
+    652.0,
+    520.0,
+    991.0
+   ],
+   "desc": "Cluster of dark green and large green bell-type peppers, not cayenne"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    511.0,
+    0.0,
+    981.0,
+    353.0
+   ],
+   "desc": "Cluster of small orange peppers on the bottom-left, not cayenne"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    453.0,
+    378.0,
+    958.0,
+    706.0
+   ],
+   "desc": "Pile of green jalapeno-type peppers in the bottom-middle, not cayenne"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    404.0,
+    688.0,
+    898.0,
+    998.0
+   ],
+   "desc": "Group of blocky red peppers on the bottom-right, not cayenne"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    42.0,
+    498.0,
+    432.0,
+    698.0
+   ],
+   "desc": "Group of short red peppers in the top-middle, not cayenne"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    108.0,
+    342.0,
+    453.0,
+    501.0
+   ],
+   "desc": "Pile of small yellow peppers, not cayenne"
+  }
+ ]
+}

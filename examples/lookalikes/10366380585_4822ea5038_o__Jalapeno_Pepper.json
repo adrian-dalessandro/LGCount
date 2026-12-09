@@ -1,0 +1,148 @@
+{
+ "category": "Jalapeno Pepper",
+ "rows": [
+  {
+   "id": "jalapeno_pepper_group_1",
+   "role": "group",
+   "bbox": [
+    470.0,
+    375.0,
+    955.0,
+    703.0
+   ],
+   "desc": "The group of Jalapeno Pepper in the scene."
+  },
+  {
+   "id": "jalapeno_pepper_1",
+   "role": "target",
+   "bbox": [
+    518.0,
+    392.0,
+    713.0,
+    471.0
+   ],
+   "desc": "Smooth medium-green jalapeno pepper lying diagonally in the center cluster"
+  },
+  {
+   "id": "jalapeno_pepper_2",
+   "role": "target",
+   "bbox": [
+    522.0,
+    555.0,
+    718.0,
+    613.0
+   ],
+   "desc": "Green jalapeno pepper on the right side of the center cluster"
+  },
+  {
+   "id": "jalapeno_pepper_3",
+   "role": "target",
+   "bbox": [
+    545.0,
+    492.0,
+    715.0,
+    565.0
+   ],
+   "desc": "Elongated green jalapeno pepper in the center group"
+  },
+  {
+   "id": "jalapeno_pepper_4",
+   "role": "target",
+   "bbox": [
+    552.0,
+    458.0,
+    718.0,
+    508.0
+   ],
+   "desc": "Green jalapeno pepper in the middle of the cluster"
+  },
+  {
+   "id": "jalapeno_pepper_5",
+   "role": "target",
+   "bbox": [
+    605.0,
+    597.0,
+    822.0,
+    678.0
+   ],
+   "desc": "Long green jalapeno pepper on the lower right of the cluster"
+  },
+  {
+   "id": "jalapeno_pepper_6",
+   "role": "target",
+   "bbox": [
+    620.0,
+    378.0,
+    795.0,
+    423.0
+   ],
+   "desc": "Green jalapeno pepper on the left edge of the center cluster"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    18.0,
+    652.0,
+    522.0,
+    988.0
+   ],
+   "desc": "Large dark-green bell-type peppers in the top right"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    508.0,
+    0.0,
+    982.0,
+    352.0
+   ],
+   "desc": "Pile of small orange peppers in the bottom left"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    402.0,
+    688.0,
+    900.0,
+    998.0
+   ],
+   "desc": "Cluster of small red glossy peppers in the bottom right"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    72.0,
+    0.0,
+    465.0,
+    345.0
+   ],
+   "desc": "Pile of long red chili peppers in the top left"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    42.0,
+    503.0,
+    428.0,
+    695.0
+   ],
+   "desc": "Group of small red chili peppers in the top middle"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    105.0,
+    338.0,
+    452.0,
+    498.0
+   ],
+   "desc": "Cluster of small yellow chili peppers in the top center"
+  }
+ ]
+}

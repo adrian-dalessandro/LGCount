@@ -1,0 +1,148 @@
+{
+ "category": "Poblano Pepper",
+ "rows": [
+  {
+   "id": "poblano_pepper_group_1",
+   "role": "group",
+   "bbox": [
+    22.0,
+    662.0,
+    525.0,
+    992.0
+   ],
+   "desc": "The group of Poblano Pepper in the scene."
+  },
+  {
+   "id": "poblano_pepper_1",
+   "role": "target",
+   "bbox": [
+    22.0,
+    804.0,
+    187.0,
+    883.0
+   ],
+   "desc": "Dark green, broad, heart-shaped pepper at the top right of the cluster"
+  },
+  {
+   "id": "poblano_pepper_2",
+   "role": "target",
+   "bbox": [
+    121.0,
+    765.0,
+    208.0,
+    826.0
+   ],
+   "desc": "Green broad pepper near the top of the cluster"
+  },
+  {
+   "id": "poblano_pepper_3",
+   "role": "target",
+   "bbox": [
+    168.0,
+    695.0,
+    313.0,
+    778.0
+   ],
+   "desc": "Dark brownish-green broad pepper in the upper-middle of the cluster"
+  },
+  {
+   "id": "poblano_pepper_4",
+   "role": "target",
+   "bbox": [
+    196.0,
+    862.0,
+    368.0,
+    991.0
+   ],
+   "desc": "Green broad pepper on the right side of the cluster"
+  },
+  {
+   "id": "poblano_pepper_5",
+   "role": "target",
+   "bbox": [
+    281.0,
+    674.0,
+    442.0,
+    775.0
+   ],
+   "desc": "Dark green broad pepper on the left side of the cluster"
+  },
+  {
+   "id": "poblano_pepper_6",
+   "role": "target",
+   "bbox": [
+    287.0,
+    771.0,
+    477.0,
+    885.0
+   ],
+   "desc": "Large dark green broad pepper in the lower-middle of the cluster"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    514.0,
+    0.0,
+    981.0,
+    333.0
+   ],
+   "desc": "Cluster of small orange peppers at the bottom left, not Poblano"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    402.0,
+    688.0,
+    897.0,
+    998.0
+   ],
+   "desc": "Cluster of small red peppers at the bottom right, not Poblano"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    514.0,
+    379.0,
+    957.0,
+    705.0
+   ],
+   "desc": "Cluster of long green serrano-like peppers at the bottom middle, not Poblano"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    71.0,
+    0.0,
+    467.0,
+    347.0
+   ],
+   "desc": "Long red hot peppers at the top left, not Poblano"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    53.0,
+    503.0,
+    430.0,
+    698.0
+   ],
+   "desc": "Cluster of small red peppers at the top middle-right, not Poblano"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    105.0,
+    342.0,
+    452.0,
+    494.0
+   ],
+   "desc": "Cluster of small yellow peppers at the top middle, not Poblano"
+  }
+ ]
+}

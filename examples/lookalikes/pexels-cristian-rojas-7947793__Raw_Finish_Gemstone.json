@@ -1,0 +1,170 @@
+{
+ "category": "Raw Finish Gemstone",
+ "rows": [
+  {
+   "id": "raw_finish_gemstone_group_1",
+   "role": "group",
+   "bbox": [
+    92.0,
+    0.0,
+    917.0,
+    780.0
+   ],
+   "desc": "The group of Raw Finish Gemstone in the scene."
+  },
+  {
+   "id": "raw_finish_gemstone_1",
+   "role": "target",
+   "bbox": [
+    92.0,
+    565.0,
+    252.0,
+    765.0
+   ],
+   "desc": "White geode/rough crystal slab with natural unpolished face, top right"
+  },
+  {
+   "id": "raw_finish_gemstone_2",
+   "role": "target",
+   "bbox": [
+    158.0,
+    12.0,
+    268.0,
+    122.0
+   ],
+   "desc": "Rough brown crystalline cluster with jagged natural surfaces, top left of the frame"
+  },
+  {
+   "id": "raw_finish_gemstone_3",
+   "role": "target",
+   "bbox": [
+    410.0,
+    148.0,
+    550.0,
+    233.0
+   ],
+   "desc": "Rough purple amethyst crystal point with jagged facets on the plate"
+  },
+  {
+   "id": "raw_finish_gemstone_4",
+   "role": "target",
+   "bbox": [
+    631.0,
+    0.0,
+    755.0,
+    66.0
+   ],
+   "desc": "Dark black rough crystal with sharp natural edges, bottom left"
+  },
+  {
+   "id": "raw_finish_gemstone_5",
+   "role": "target",
+   "bbox": [
+    698.0,
+    542.0,
+    864.0,
+    780.0
+   ],
+   "desc": "Clear white quartz rough crystal with jagged terminations, bottom right"
+  },
+  {
+   "id": "raw_finish_gemstone_6",
+   "role": "target",
+   "bbox": [
+    816.0,
+    365.0,
+    917.0,
+    505.0
+   ],
+   "desc": "Gray rough crystal cluster with uneven natural surface, bottom center"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    202.0,
+    213.0,
+    634.0,
+    600.0
+   ],
+   "desc": "White sage smudge bundle tied with white string, not a gemstone"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    289.0,
+    181.0,
+    408.0,
+    313.0
+   ],
+   "desc": "Smooth polished brown-orange tumbled stone, not raw finish"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    238.0,
+    271.0,
+    337.0,
+    415.0
+   ],
+   "desc": "Smooth green tumbled stone on plate, polished not raw"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    478.0,
+    513.0,
+    615.0,
+    617.0
+   ],
+   "desc": "Smooth red tumbled stone on plate, polished not raw"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    294.0,
+    762.0,
+    402.0,
+    890.0
+   ],
+   "desc": "Smooth dark blue tumbled stone, polished not raw"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    499.0,
+    815.0,
+    612.0,
+    935.0
+   ],
+   "desc": "Smooth green tumbled stone on right, polished not raw"
+  },
+  {
+   "id": "exclude_7",
+   "role": "distractor",
+   "bbox": [
+    368.0,
+    562.0,
+    505.0,
+    658.0
+   ],
+   "desc": "Smooth pink tumbled stone on plate, polished not raw"
+  },
+  {
+   "id": "exclude_8",
+   "role": "distractor",
+   "bbox": [
+    803.0,
+    188.0,
+    920.0,
+    290.0
+   ],
+   "desc": "Flat patterned tumbled stone bottom left, polished not raw"
+  }
+ ]
+}

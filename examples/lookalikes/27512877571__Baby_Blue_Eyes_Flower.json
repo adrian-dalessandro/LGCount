@@ -1,0 +1,126 @@
+{
+ "category": "Baby Blue Eyes Flower",
+ "rows": [
+  {
+   "id": "baby_blue_eyes_flower_group_1",
+   "role": "group",
+   "bbox": [
+    420.0,
+    38.0,
+    666.0,
+    978.0
+   ],
+   "desc": "The group of Baby Blue Eyes Flower in the scene."
+  },
+  {
+   "id": "baby_blue_eyes_flower_1",
+   "role": "target",
+   "bbox": [
+    422.0,
+    872.0,
+    558.0,
+    978.0
+   ],
+   "desc": "Prominent blue flower cluster on the far right foreground"
+  },
+  {
+   "id": "baby_blue_eyes_flower_2",
+   "role": "target",
+   "bbox": [
+    432.0,
+    95.0,
+    540.0,
+    150.0
+   ],
+   "desc": "Upright blue flower spike with small star-shaped blossoms on the left foreground"
+  },
+  {
+   "id": "baby_blue_eyes_flower_3",
+   "role": "target",
+   "bbox": [
+    462.0,
+    638.0,
+    562.0,
+    692.0
+   ],
+   "desc": "Blue flower spike in the center-right foreground"
+  },
+  {
+   "id": "baby_blue_eyes_flower_4",
+   "role": "target",
+   "bbox": [
+    472.0,
+    700.0,
+    558.0,
+    763.0
+   ],
+   "desc": "Blue flower cluster to the right of center in the foreground"
+  },
+  {
+   "id": "baby_blue_eyes_flower_5",
+   "role": "target",
+   "bbox": [
+    512.0,
+    196.0,
+    622.0,
+    243.0
+   ],
+   "desc": "Blue flower cluster rising among the grass in the left-center foreground"
+  },
+  {
+   "id": "baby_blue_eyes_flower_6",
+   "role": "target",
+   "bbox": [
+    522.0,
+    842.0,
+    568.0,
+    886.0
+   ],
+   "desc": "Smaller blue flower cluster near the right edge"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    565.0,
+    312.0,
+    607.0,
+    350.0
+   ],
+   "desc": "Bright yellow cup-shaped flower (California poppy), not a Baby Blue Eyes"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    562.0,
+    405.0,
+    602.0,
+    438.0
+   ],
+   "desc": "Yellow poppy bloom in the center foreground, not a Baby Blue Eyes"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    517.0,
+    569.0,
+    552.0,
+    605.0
+   ],
+   "desc": "Yellow poppy flower among the blue spikes, not a Baby Blue Eyes"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    467.0,
+    538.0,
+    507.0,
+    568.0
+   ],
+   "desc": "Yellow poppy bloom in the mid-foreground, not a Baby Blue Eyes"
+  }
+ ]
+}

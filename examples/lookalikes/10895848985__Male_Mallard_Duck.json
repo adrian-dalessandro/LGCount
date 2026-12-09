@@ -1,0 +1,170 @@
+{
+ "category": "Male Mallard Duck",
+ "rows": [
+  {
+   "id": "male_mallard_duck_group_1",
+   "role": "group",
+   "bbox": [
+    188.0,
+    16.0,
+    978.0,
+    737.0
+   ],
+   "desc": "The group of Male Mallard Duck in the scene."
+  },
+  {
+   "id": "male_mallard_duck_1",
+   "role": "target",
+   "bbox": [
+    188.0,
+    337.0,
+    302.0,
+    465.0
+   ],
+   "desc": "Mallard with green head, white neck ring, brown chest and grey body standing on gravel"
+  },
+  {
+   "id": "male_mallard_duck_2",
+   "role": "target",
+   "bbox": [
+    275.0,
+    16.0,
+    387.0,
+    127.0
+   ],
+   "desc": "Mallard with green head and grey body on the left"
+  },
+  {
+   "id": "male_mallard_duck_3",
+   "role": "target",
+   "bbox": [
+    298.0,
+    255.0,
+    452.0,
+    353.0
+   ],
+   "desc": "Mallard with green head and brown chest facing right"
+  },
+  {
+   "id": "male_mallard_duck_4",
+   "role": "target",
+   "bbox": [
+    337.0,
+    17.0,
+    518.0,
+    100.0
+   ],
+   "desc": "Mallard with green head and white belly on the left edge"
+  },
+  {
+   "id": "male_mallard_duck_5",
+   "role": "target",
+   "bbox": [
+    458.0,
+    208.0,
+    580.0,
+    373.0
+   ],
+   "desc": "Mallard with green head and yellow bill facing right"
+  },
+  {
+   "id": "male_mallard_duck_6",
+   "role": "target",
+   "bbox": [
+    808.0,
+    585.0,
+    978.0,
+    737.0
+   ],
+   "desc": "Mallard with dark head, grey body and white belly at bottom right"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    0.0,
+    682.0,
+    602.0,
+    995.0
+   ],
+   "desc": "Silver car parked on the right side"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    722.0,
+    655.0,
+    885.0,
+    900.0
+   ],
+   "desc": "Brown mottled female mallard at bottom right"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    500.0,
+    423.0,
+    692.0,
+    630.0
+   ],
+   "desc": "White duck with a pink/red marking, not a male mallard"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    575.0,
+    197.0,
+    705.0,
+    390.0
+   ],
+   "desc": "Brown mottled female mallard feeding on gravel"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    748.0,
+    68.0,
+    937.0,
+    195.0
+   ],
+   "desc": "Brown mottled female duck at bottom left"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    370.0,
+    452.0,
+    525.0,
+    590.0
+   ],
+   "desc": "Brown mottled female mallard standing in middle"
+  },
+  {
+   "id": "exclude_7",
+   "role": "distractor",
+   "bbox": [
+    57.0,
+    626.0,
+    190.0,
+    677.0
+   ],
+   "desc": "Brown mottled female duck on the grass at top"
+  },
+  {
+   "id": "exclude_8",
+   "role": "distractor",
+   "bbox": [
+    172.0,
+    5.0,
+    267.0,
+    72.0
+   ],
+   "desc": "Dark duck on the grass at top left, not a male mallard"
+  }
+ ]
+}

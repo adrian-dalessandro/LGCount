@@ -1,0 +1,115 @@
+{
+ "category": "California Poppy Flower",
+ "rows": [
+  {
+   "id": "california_poppy_flower_group_1",
+   "role": "group",
+   "bbox": [
+    685.0,
+    95.0,
+    995.0,
+    655.0
+   ],
+   "desc": "The group of California Poppy Flower in the scene."
+  },
+  {
+   "id": "california_poppy_flower_1",
+   "role": "target",
+   "bbox": [
+    735.0,
+    115.0,
+    785.0,
+    145.0
+   ],
+   "desc": "Bright orange cup-shaped California Poppy bloom on the left side of the foreground meadow"
+  },
+  {
+   "id": "california_poppy_flower_2",
+   "role": "target",
+   "bbox": [
+    752.0,
+    503.0,
+    792.0,
+    523.0
+   ],
+   "desc": "Upright orange California Poppy bud/bloom toward the right-center"
+  },
+  {
+   "id": "california_poppy_flower_3",
+   "role": "target",
+   "bbox": [
+    766.0,
+    265.0,
+    800.0,
+    285.0
+   ],
+   "desc": "Small orange California Poppy flower standing among the green grass"
+  },
+  {
+   "id": "california_poppy_flower_4",
+   "role": "target",
+   "bbox": [
+    782.0,
+    572.0,
+    830.0,
+    602.0
+   ],
+   "desc": "Bright orange California Poppy on the right side of the floral cluster"
+  },
+  {
+   "id": "california_poppy_flower_5",
+   "role": "target",
+   "bbox": [
+    848.0,
+    405.0,
+    898.0,
+    435.0
+   ],
+   "desc": "Orange California Poppy flower with open petals in the middle of the meadow"
+  },
+  {
+   "id": "california_poppy_flower_6",
+   "role": "target",
+   "bbox": [
+    855.0,
+    315.0,
+    905.0,
+    348.0
+   ],
+   "desc": "Vibrant orange California Poppy in full bloom near the center-left"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    638.0,
+    875.0,
+    845.0,
+    978.0
+   ],
+   "desc": "Tall spike of blue-purple lupine flowers, NOT a California Poppy"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    700.0,
+    700.0,
+    835.0,
+    760.0
+   ],
+   "desc": "Cluster of blue-purple lupine blossoms, NOT a California Poppy"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    805.0,
+    195.0,
+    940.0,
+    240.0
+   ],
+   "desc": "Vertical stalk of blue-purple lupine flowers, NOT a California Poppy"
+  }
+ ]
+}

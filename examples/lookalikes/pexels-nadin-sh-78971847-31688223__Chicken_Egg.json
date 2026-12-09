@@ -1,0 +1,159 @@
+{
+ "category": "Chicken Egg",
+ "rows": [
+  {
+   "id": "chicken_egg_group_1",
+   "role": "group",
+   "bbox": [
+    10.0,
+    207.0,
+    562.0,
+    855.0
+   ],
+   "desc": "The group of Chicken Egg in the scene."
+  },
+  {
+   "id": "chicken_egg_1",
+   "role": "target",
+   "bbox": [
+    10.0,
+    338.0,
+    188.0,
+    625.0
+   ],
+   "desc": "Large brown chicken egg at the top of the basket"
+  },
+  {
+   "id": "chicken_egg_2",
+   "role": "target",
+   "bbox": [
+    73.0,
+    617.0,
+    323.0,
+    838.0
+   ],
+   "desc": "Large white chicken egg at the top right of the basket"
+  },
+  {
+   "id": "chicken_egg_3",
+   "role": "target",
+   "bbox": [
+    152.0,
+    207.0,
+    385.0,
+    440.0
+   ],
+   "desc": "Large cream/white chicken egg on the left of the basket"
+  },
+  {
+   "id": "chicken_egg_4",
+   "role": "target",
+   "bbox": [
+    180.0,
+    434.0,
+    420.0,
+    658.0
+   ],
+   "desc": "Large beige chicken egg in the center of the basket"
+  },
+  {
+   "id": "chicken_egg_5",
+   "role": "target",
+   "bbox": [
+    333.0,
+    625.0,
+    562.0,
+    855.0
+   ],
+   "desc": "Large light-beige chicken egg on the right side of the basket"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    108.0,
+    282.0,
+    266.0,
+    462.0
+   ],
+   "desc": "Yellow daffodil flower, not an egg"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    812.0,
+    30.0,
+    995.0,
+    174.0
+   ],
+   "desc": "Small pale quail egg on the table, not a chicken egg"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    693.0,
+    97.0,
+    837.0,
+    272.0
+   ],
+   "desc": "Small speckled quail egg on the table, not a chicken egg"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    575.0,
+    385.0,
+    712.0,
+    567.0
+   ],
+   "desc": "Small heavily spotted quail egg, not a chicken egg"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    517.0,
+    275.0,
+    658.0,
+    438.0
+   ],
+   "desc": "Small speckled quail egg, not a chicken egg"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    478.0,
+    496.0,
+    630.0,
+    647.0
+   ],
+   "desc": "Small speckled quail egg, not a chicken egg"
+  },
+  {
+   "id": "exclude_7",
+   "role": "distractor",
+   "bbox": [
+    418.0,
+    428.0,
+    575.0,
+    572.0
+   ],
+   "desc": "Small pale quail egg with dark spots, not a chicken egg"
+  },
+  {
+   "id": "exclude_8",
+   "role": "distractor",
+   "bbox": [
+    545.0,
+    572.0,
+    690.0,
+    726.0
+   ],
+   "desc": "Small dark-speckled quail egg, not a chicken egg"
+  }
+ ]
+}

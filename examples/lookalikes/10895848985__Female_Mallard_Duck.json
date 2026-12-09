@@ -1,0 +1,170 @@
+{
+ "category": "Female Mallard Duck",
+ "rows": [
+  {
+   "id": "female_mallard_duck_group_1",
+   "role": "group",
+   "bbox": [
+    62.0,
+    66.0,
+    935.0,
+    996.0
+   ],
+   "desc": "The group of Female Mallard Duck in the scene."
+  },
+  {
+   "id": "female_mallard_duck_1",
+   "role": "target",
+   "bbox": [
+    62.0,
+    626.0,
+    188.0,
+    675.0
+   ],
+   "desc": "Brown mottled female mallard standing on the grass near the top right by the car"
+  },
+  {
+   "id": "female_mallard_duck_2",
+   "role": "target",
+   "bbox": [
+    370.0,
+    462.0,
+    521.0,
+    592.0
+   ],
+   "desc": "Brown mottled female mallard in the center of the gravel area"
+  },
+  {
+   "id": "female_mallard_duck_3",
+   "role": "target",
+   "bbox": [
+    575.0,
+    196.0,
+    705.0,
+    386.0
+   ],
+   "desc": "Brown mottled female mallard pecking at the ground on the left side"
+  },
+  {
+   "id": "female_mallard_duck_4",
+   "role": "target",
+   "bbox": [
+    636.0,
+    401.0,
+    853.0,
+    662.0
+   ],
+   "desc": "Brown mottled female mallard walking across the gravel in the center"
+  },
+  {
+   "id": "female_mallard_duck_5",
+   "role": "target",
+   "bbox": [
+    718.0,
+    655.0,
+    882.0,
+    901.0
+   ],
+   "desc": "Brown mottled female mallard with a blue wing patch on the bottom right"
+  },
+  {
+   "id": "female_mallard_duck_6",
+   "role": "target",
+   "bbox": [
+    752.0,
+    66.0,
+    935.0,
+    196.0
+   ],
+   "desc": "Brown mottled female mallard pecking at the gravel in the bottom left"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    0.0,
+    682.0,
+    598.0,
+    998.0
+   ],
+   "desc": "Silver car parked on the right, not a duck"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    508.0,
+    424.0,
+    693.0,
+    630.0
+   ],
+   "desc": "White duck with red facial wattles (Muscovy duck), not a female mallard"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    808.0,
+    586.0,
+    978.0,
+    738.0
+   ],
+   "desc": "Duck with dark head and grey body, not a female mallard"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    458.0,
+    206.0,
+    582.0,
+    374.0
+   ],
+   "desc": "Male mallard with green head pecking at the gravel"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    297.0,
+    256.0,
+    452.0,
+    356.0
+   ],
+   "desc": "Male mallard with green head and chestnut breast"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    337.0,
+    18.0,
+    515.0,
+    100.0
+   ],
+   "desc": "Male mallard with green head and white breast"
+  },
+  {
+   "id": "exclude_7",
+   "role": "distractor",
+   "bbox": [
+    188.0,
+    347.0,
+    305.0,
+    464.0
+   ],
+   "desc": "Male mallard with green head and grey body on the grass"
+  },
+  {
+   "id": "exclude_8",
+   "role": "distractor",
+   "bbox": [
+    265.0,
+    468.0,
+    421.0,
+    526.0
+   ],
+   "desc": "Male mallard with green head and white neck ring"
+  }
+ ]
+}

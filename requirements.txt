@@ -1,0 +1,15 @@
+# Stage 1 ALONE (getting a layout from the hosted upsampler, then stopping)
+# needs only `pillow` from this file -- see "Just the layout, nothing else" in
+# the README. Everything below is for the counter, and for running the
+# upsampler on your own GPU.
+# Python >= 3.11 (diffusers 0.42+ requires it)
+torch>=2.4
+torchvision>=0.19        # AutoProcessor for the Qwen3-VL text encoder imports it
+diffusers>=0.42          # first release with Flux3Transformer2DModel
+transformers>=4.52        # also the Stage-1 upsampler (lgcount/upsample.py)
+accelerate>=0.30         # device_map='auto' for the 27B upsampler
+peft>=0.11
+safetensors>=0.4
+numpy>=1.24
+opencv-python-headless>=4.8   # INTER_LANCZOS4; PIL's Lanczos is a different filter
+pillow>=10.0

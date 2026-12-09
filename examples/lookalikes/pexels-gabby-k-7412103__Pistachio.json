@@ -1,0 +1,137 @@
+{
+ "category": "Pistachio",
+ "rows": [
+  {
+   "id": "pistachio_group_1",
+   "role": "group",
+   "bbox": [
+    35.0,
+    500.0,
+    550.0,
+    895.0
+   ],
+   "desc": "The group of Pistachio in the scene."
+  },
+  {
+   "id": "pistachio_1",
+   "role": "target",
+   "bbox": [
+    68.0,
+    780.0,
+    113.0,
+    822.0
+   ],
+   "desc": "cream pistachio with visible shell seam, upper right"
+  },
+  {
+   "id": "pistachio_2",
+   "role": "target",
+   "bbox": [
+    71.0,
+    722.0,
+    115.0,
+    778.0
+   ],
+   "desc": "pale cream pistachio in shell, top of cluster"
+  },
+  {
+   "id": "pistachio_3",
+   "role": "target",
+   "bbox": [
+    118.0,
+    662.0,
+    165.0,
+    715.0
+   ],
+   "desc": "light green-cream pistachio in shell"
+  },
+  {
+   "id": "pistachio_4",
+   "role": "target",
+   "bbox": [
+    148.0,
+    505.0,
+    195.0,
+    558.0
+   ],
+   "desc": "pistachio with split shell, mid-upper area"
+  },
+  {
+   "id": "pistachio_5",
+   "role": "target",
+   "bbox": [
+    215.0,
+    585.0,
+    258.0,
+    645.0
+   ],
+   "desc": "cream pistachio with dark seam line"
+  },
+  {
+   "id": "pistachio_6",
+   "role": "target",
+   "bbox": [
+    410.0,
+    725.0,
+    478.0,
+    782.0
+   ],
+   "desc": "pistachio in shell near lower edge of cluster"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    130.0,
+    20.0,
+    490.0,
+    360.0
+   ],
+   "desc": "mix of yellow and brown raisins and almonds, not pistachios"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    480.0,
+    100.0,
+    880.0,
+    400.0
+   ],
+   "desc": "cluster of brown pointed almonds, not pistachios"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    698.0,
+    880.0,
+    935.0,
+    999.0
+   ],
+   "desc": "pile of dark brown raisins, not pistachios"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    122.0,
+    328.0,
+    215.0,
+    445.0
+   ],
+   "desc": "orange dried apricot slice, not a pistachio"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    65.0,
+    455.0,
+    175.0,
+    540.0
+   ],
+   "desc": "craggy light-brown walnut piece, not a pistachio"
+  }
+ ]
+}

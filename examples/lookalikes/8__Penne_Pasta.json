@@ -1,0 +1,115 @@
+{
+ "category": "Penne Pasta",
+ "rows": [
+  {
+   "id": "penne_pasta_group_1",
+   "role": "group",
+   "bbox": [
+    250.0,
+    600.0,
+    735.0,
+    882.0
+   ],
+   "desc": "The group of Penne Pasta in the scene."
+  },
+  {
+   "id": "penne_pasta_1",
+   "role": "target",
+   "bbox": [
+    250.0,
+    672.0,
+    458.0,
+    728.0
+   ],
+   "desc": "Vertical penne tube pasta piece at the top of the right spoon"
+  },
+  {
+   "id": "penne_pasta_2",
+   "role": "target",
+   "bbox": [
+    272.0,
+    712.0,
+    491.0,
+    778.0
+   ],
+   "desc": "Vertical penne tube pasta piece next to the top one"
+  },
+  {
+   "id": "penne_pasta_3",
+   "role": "target",
+   "bbox": [
+    351.0,
+    745.0,
+    615.0,
+    835.0
+   ],
+   "desc": "Long diagonal penne tube pasta piece"
+  },
+  {
+   "id": "penne_pasta_4",
+   "role": "target",
+   "bbox": [
+    388.0,
+    655.0,
+    500.0,
+    715.0
+   ],
+   "desc": "Diagonal penne piece with a clearly visible hollow center"
+  },
+  {
+   "id": "penne_pasta_5",
+   "role": "target",
+   "bbox": [
+    401.0,
+    775.0,
+    631.0,
+    878.0
+   ],
+   "desc": "Diagonal penne tube pasta piece on the right side"
+  },
+  {
+   "id": "penne_pasta_6",
+   "role": "target",
+   "bbox": [
+    503.0,
+    728.0,
+    725.0,
+    781.0
+   ],
+   "desc": "Vertical penne tube pasta piece in the lower cluster"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    268.0,
+    608.0,
+    998.0,
+    885.0
+   ],
+   "desc": "Decorated spoon holding the penne pasta"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    272.0,
+    95.0,
+    998.0,
+    365.0
+   ],
+   "desc": "Decorated spoon holding the fusilli pasta"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    272.0,
+    62.0,
+    725.0,
+    375.0
+   ],
+   "desc": "Spiral fusilli pasta in the left spoon, NOT penne"
+  }
+ ]
+}

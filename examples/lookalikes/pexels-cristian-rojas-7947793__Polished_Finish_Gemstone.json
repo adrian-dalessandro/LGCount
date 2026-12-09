@@ -1,0 +1,170 @@
+{
+ "category": "Polished Finish Gemstone",
+ "rows": [
+  {
+   "id": "polished_finish_gemstone_group_1",
+   "role": "group",
+   "bbox": [
+    240.0,
+    182.0,
+    615.0,
+    936.0
+   ],
+   "desc": "The group of Polished Finish Gemstone in the scene."
+  },
+  {
+   "id": "polished_finish_gemstone_1",
+   "role": "target",
+   "bbox": [
+    240.0,
+    270.0,
+    338.0,
+    415.0
+   ],
+   "desc": "Smooth tumbled green gemstone on the plate"
+  },
+  {
+   "id": "polished_finish_gemstone_2",
+   "role": "target",
+   "bbox": [
+    288.0,
+    182.0,
+    408.0,
+    313.0
+   ],
+   "desc": "Glossy reddish-brown polished gemstone on the plate"
+  },
+  {
+   "id": "polished_finish_gemstone_3",
+   "role": "target",
+   "bbox": [
+    295.0,
+    762.0,
+    401.0,
+    889.0
+   ],
+   "desc": "Polished dark-blue lapis gemstone on the right"
+  },
+  {
+   "id": "polished_finish_gemstone_4",
+   "role": "target",
+   "bbox": [
+    370.0,
+    562.0,
+    505.0,
+    659.0
+   ],
+   "desc": "Smooth pink rose-quartz polished gemstone on the plate"
+  },
+  {
+   "id": "polished_finish_gemstone_5",
+   "role": "target",
+   "bbox": [
+    478.0,
+    513.0,
+    615.0,
+    617.0
+   ],
+   "desc": "Glossy deep-red polished gemstone on the plate"
+  },
+  {
+   "id": "polished_finish_gemstone_6",
+   "role": "target",
+   "bbox": [
+    500.0,
+    815.0,
+    612.0,
+    936.0
+   ],
+   "desc": "Smooth green polished gemstone on the right"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    158.0,
+    38.0,
+    741.0,
+    757.0
+   ],
+   "desc": "Grey ceramic plate holding the items (not a gemstone)"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    202.0,
+    213.0,
+    633.0,
+    598.0
+   ],
+   "desc": "Dried sage smudge bundle tied with string (not a gemstone)"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    700.0,
+    545.0,
+    863.0,
+    780.0
+   ],
+   "desc": "Raw white crystal shard bottom-right (not polished)"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    91.0,
+    565.0,
+    255.0,
+    767.0
+   ],
+   "desc": "White geode/crystal cluster top-right (raw, not polished)"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    817.0,
+    364.0,
+    917.0,
+    505.0
+   ],
+   "desc": "Dark rough mineral bottom-center (not polished)"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    156.0,
+    12.0,
+    268.0,
+    122.0
+   ],
+   "desc": "Rough brown mineral cluster top-left (not polished)"
+  },
+  {
+   "id": "exclude_7",
+   "role": "distractor",
+   "bbox": [
+    803.0,
+    186.0,
+    919.0,
+    289.0
+   ],
+   "desc": "Brown fossil-like rough stone bottom-left (not a polished gemstone)"
+  },
+  {
+   "id": "exclude_8",
+   "role": "distractor",
+   "bbox": [
+    555.0,
+    423.0,
+    663.0,
+    531.0
+   ],
+   "desc": "Grey cubic stone block, rough/cut rather than polished (not a polished gemstone)"
+  }
+ ]
+}

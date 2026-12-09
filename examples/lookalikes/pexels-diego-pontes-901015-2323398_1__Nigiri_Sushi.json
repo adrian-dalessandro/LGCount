@@ -1,0 +1,170 @@
+{
+ "category": "Nigiri Sushi",
+ "rows": [
+  {
+   "id": "nigiri_sushi_group_1",
+   "role": "group",
+   "bbox": [
+    454.0,
+    20.0,
+    874.0,
+    934.0
+   ],
+   "desc": "The group of Nigiri Sushi in the scene."
+  },
+  {
+   "id": "nigiri_sushi_1",
+   "role": "target",
+   "bbox": [
+    454.0,
+    24.0,
+    588.0,
+    258.0
+   ],
+   "desc": "Salmon slice over rice topped with a green scallion strip (nigiri)"
+  },
+  {
+   "id": "nigiri_sushi_2",
+   "role": "target",
+   "bbox": [
+    542.0,
+    20.0,
+    686.0,
+    256.0
+   ],
+   "desc": "Salmon slice over rice topped with a green scallion strip (nigiri)"
+  },
+  {
+   "id": "nigiri_sushi_3",
+   "role": "target",
+   "bbox": [
+    584.0,
+    682.0,
+    708.0,
+    934.0
+   ],
+   "desc": "Salmon draped over a mound of rice (nigiri)"
+  },
+  {
+   "id": "nigiri_sushi_4",
+   "role": "target",
+   "bbox": [
+    616.0,
+    44.0,
+    764.0,
+    278.0
+   ],
+   "desc": "Salmon slice over rice topped with a green scallion strip (nigiri)"
+  },
+  {
+   "id": "nigiri_sushi_5",
+   "role": "target",
+   "bbox": [
+    652.0,
+    662.0,
+    800.0,
+    910.0
+   ],
+   "desc": "Salmon draped over a mound of rice (nigiri)"
+  },
+  {
+   "id": "nigiri_sushi_6",
+   "role": "target",
+   "bbox": [
+    716.0,
+    590.0,
+    874.0,
+    838.0
+   ],
+   "desc": "Salmon draped over a mound of rice (nigiri)"
+  },
+  {
+   "id": "exclude_1",
+   "role": "distractor",
+   "bbox": [
+    76.0,
+    550.0,
+    474.0,
+    998.0
+   ],
+   "desc": "Red chopsticks resting on the board (not nigiri)"
+  },
+  {
+   "id": "exclude_2",
+   "role": "distractor",
+   "bbox": [
+    0.0,
+    766.0,
+    204.0,
+    998.0
+   ],
+   "desc": "White bowl of black and white sesame seeds (not nigiri)"
+  },
+  {
+   "id": "exclude_3",
+   "role": "distractor",
+   "bbox": [
+    118.0,
+    530.0,
+    300.0,
+    734.0
+   ],
+   "desc": "Small white bowl of pickled ginger (not nigiri)"
+  },
+  {
+   "id": "exclude_4",
+   "role": "distractor",
+   "bbox": [
+    712.0,
+    172.0,
+    866.0,
+    330.0
+   ],
+   "desc": "Uramaki roll with rice outside and sesame (not nigiri)"
+  },
+  {
+   "id": "exclude_5",
+   "role": "distractor",
+   "bbox": [
+    268.0,
+    72.0,
+    400.0,
+    188.0
+   ],
+   "desc": "Salmon-wrapped roll topped with white cream (not nigiri)"
+  },
+  {
+   "id": "exclude_6",
+   "role": "distractor",
+   "bbox": [
+    200.0,
+    158.0,
+    314.0,
+    282.0
+   ],
+   "desc": "Maki roll with dark seaweed outside and salmon/cream center (not nigiri)"
+  },
+  {
+   "id": "exclude_7",
+   "role": "distractor",
+   "bbox": [
+    302.0,
+    488.0,
+    414.0,
+    610.0
+   ],
+   "desc": "Fried/tempura maki roll (not nigiri)"
+  },
+  {
+   "id": "exclude_8",
+   "role": "distractor",
+   "bbox": [
+    306.0,
+    638.0,
+    414.0,
+    752.0
+   ],
+   "desc": "Dollop of green wasabi (not nigiri)"
+  }
+ ]
+}
