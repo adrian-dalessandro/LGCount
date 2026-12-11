@@ -7,9 +7,6 @@
 [![Weights](https://img.shields.io/badge/download-weights-brightgreen)](https://drive.google.com/drive/folders/1Yg328F3AFhar0_D9jE7coXFWfGqswWx2?usp=drive_link) &nbsp;
 [![Data](https://img.shields.io/badge/download-lookalikes-blue)](https://dalessandro.dev/datasets/lookalikes/) 
 
-> [!NOTE]
-> The results from the paper are simply what I could achieve given the project timeline and dataset constraints. I think the model has a much higher performance bound with more data and better loss functions. I strongly encourage people to explore extensions to this work 🙂
-
 
 # 🧾 LGCount: Layout-Guided Zero-Shot Object Counting
 
