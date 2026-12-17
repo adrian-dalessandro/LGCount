@@ -48,7 +48,7 @@ We have provided a (somewhat limited) Huggingface Space to demonstrate the Count
 To use the interface, the simplest option is to add an image from `examples/lookalikes/` and the companion layout as a `.json` file, which can be placed where the red arrow points in the example below. This will auto-populate all of the fields. You can otherwise add your own layout and descriptions, but it's slightly time consuming to fill it out yourself and an upsampler tends to provide better descriptions!
 
 > [!WARNING]
-> Dense mixed scenes with very visually similar categories are a known limitation of our method and we don't claim to perfectly solve this under all settings. Sometimes, it requires tweaking the prompt a bit to get it working, so if your handcrafted layout doesn't work for the demo below when analyzing very hard scenes, give it a few tries with different naming conventions and descriptions! 
+> Despite providing substantial improvements on dense mixed scenes with very visually similar categories, they still remain a limitation of our method and we don't claim to perfectly solve this under all settings. Sometimes, it requires tweaking the prompt a bit to get it working, so if your handcrafted layout doesn't work for the demo below when analyzing very hard scenes, give it a few tries with different naming conventions and descriptions!
 
 ![banner](./asset_demo_demo.png)
 
